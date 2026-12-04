@@ -3,5 +3,5 @@ DMS is golang package for calculating angle conversion to DMS(Degrees Minutes Se
 
 # Installation
 ````
-$ go get github.com/mshafiee/dms
+$ go get github.com/astrology-labs/dms
 ````
